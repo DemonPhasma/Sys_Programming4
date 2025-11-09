@@ -1,0 +1,41 @@
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1_MarkupCompile.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1_MarkupCompile.lref
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\bin\Debug\net9.0-windows\exercise1.exe
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\bin\Debug\net9.0-windows\exercise1.deps.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\bin\Debug\net9.0-windows\exercise1.runtimeconfig.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\bin\Debug\net9.0-windows\exercise1.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\bin\Debug\net9.0-windows\exercise1.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.g.resources
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.AssemblyInfo.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\refint\exercise1.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\exercise1.genruntimeconfig.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\exercise1\obj\Debug\net9.0-windows\ref\exercise1.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\bin\Debug\net9.0-windows\exercise1.exe
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\bin\Debug\net9.0-windows\exercise1.deps.json
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\bin\Debug\net9.0-windows\exercise1.runtimeconfig.json
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\bin\Debug\net9.0-windows\exercise1.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\bin\Debug\net9.0-windows\exercise1.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1_MarkupCompile.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1_MarkupCompile.lref
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.g.resources
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.AssemblyInfoInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.AssemblyInfo.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.csproj.CoreCompileInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.sourcelink.json
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\refint\exercise1.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\exercise1.genruntimeconfig.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming4\exercise1\obj\Debug\net9.0-windows\ref\exercise1.dll
